@@ -6,7 +6,7 @@ import (
 )
 
 var (
-	Version   = "0.8.1"
+	Version   = "0.8.2"
 	GitCommit = "dev"
 	BuildTime = "unknown"
 	GoVersion = runtime.Version()

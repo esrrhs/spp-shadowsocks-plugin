@@ -3,8 +3,8 @@ module github.com/esrrhs/spp-shadowsocks-plugin
 go 1.27.3
 
 require (
-	github.com/esrrhs/gohome v0.0.0-20261026125020-3c073e921de4
-	github.com/esrrhs/spp v0.14.2-0.20261026124309-c610afd66df5
+	github.com/esrrhs/gohome v0.0.0-20261106024440-da7912ccb93e
+	github.com/esrrhs/spp v0.15.1-0.20261105130154-6baebb3054ad
 	github.com/pkg/errors v0.9.1
 )
 
@@ -12,15 +12,16 @@ require (
 	github.com/OneOfOne/xxhash v1.2.8 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/klauspost/compress v1.20.3 // indirect
-	github.com/klauspost/cpuid/v2 v2.4.1 // indirect
+	github.com/klauspost/cpuid/v2 v2.4.2 // indirect
 	github.com/klauspost/reedsolomon v1.14.2 // indirect
-	github.com/quic-go/quic-go v0.64.1 // indirect
+	github.com/miekg/dns v1.1.73 // indirect
+	github.com/quic-go/quic-go v0.65.0 // indirect
 	github.com/templexxx/cpufeat v0.0.0-20180724012125-cef66df7f161 // indirect
 	github.com/templexxx/xor v0.0.0-20191217153810-f85b25db303b // indirect
 	github.com/tjfoc/gmsm v1.4.1 // indirect
 	github.com/xtaci/kcp-go v5.4.20+incompatible // indirect
 	golang.org/x/crypto v0.58.0 // indirect
-	golang.org/x/net v0.61.0 // indirect
+	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/sys v0.49.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
