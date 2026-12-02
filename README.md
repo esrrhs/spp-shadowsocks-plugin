@@ -1,5 +1,9 @@
 # spp-shadowsocks-plugin
 
+> **Disclaimer.** This project is intended only for network protocol research, weak-network connectivity testing, and diagnostics in environments you are authorized to operate. Do not use it in any way that violates local laws or regulations, bypasses billing systems, or accesses networks without authorization. The authors accept no liability for misuse.
+>
+> **Third-party links.** External projects referenced in this README (such as `go-shadowsocks2` and Shadowsocks SIP003) are *Third-party project, not audited or maintained by this repo*.
+
 [<img src="https://img.shields.io/github/license/esrrhs/spp-shadowsocks-plugin">](https://github.com/esrrhs/spp-shadowsocks-plugin)
 [<img src="https://img.shields.io/github/languages/top/esrrhs/spp-shadowsocks-plugin">](https://github.com/esrrhs/spp-shadowsocks-plugin)
 [<img src="https://img.shields.io/github/v/release/esrrhs/spp-shadowsocks-plugin">](https://github.com/esrrhs/spp-shadowsocks-plugin/releases)
